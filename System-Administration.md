@@ -5,7 +5,7 @@
 * SAN(Storage Area Network) : 스토리지를 위한 네트워크 (여러 대의 호스트가 host bus adapter를 통해 스토리지로 N:1 연결 가능)
 
 > 참고 자료:
-> http://daddycat.blogspot.kr/2011/05/das-nas-san.html
+<br> http://daddycat.blogspot.kr/2011/05/das-nas-san.html
 
 ### 2. chroot에 대해서 설명하시오.
 
@@ -22,7 +22,7 @@
 
 ![](https://user-images.githubusercontent.com/2810001/89788092-8f3e0480-db59-11ea-8342-8e590bd3f0b0.png)
 > 참고 자료:
-> https://access.redhat.com/solutions/1532
+<br> https://access.redhat.com/solutions/1532
 
 ### 5. FUSE와 파일시스템의 차이는? 성능 차이를 무시하고라도 FUSE는 쓸만한가?
 
@@ -40,9 +40,17 @@ FUSE는 Filesystem in Userspace이며, 파일시스템 위에 가상의 사용�
 
 인터렉티브 응용프로그램 로더
 
+> 참고 자료:
+<br> https://ko.wikipedia.org/wiki/셸
+
 ### 9. 리눅스 서버에 원격으로 접근할 수 있는 방법과 장단점을 나열하시오.
 
 telnet, ssh, rsh, scp …
+
+> 참고 자료:
+<br>https://ko.wikipedia.org/wiki/텔넷
+<br>https://ko.wikipedia.org/wiki/시큐어_셸
+<br>https://ko.wikipedia.org/wiki/리모트_셸
 
 ### 10. load average (/proc/loadavg) 값은 각각 어떤 의미고 어떻게 해석해야 하는가?
 
@@ -61,4 +69,4 @@ telnet, ssh, rsh, scp …
 ### 12. 리눅스 배포본을 비교해보시오. (Red Hat, CentOS, Oracle Linux, SUSE, Ubuntu)
 
 > 참고 자료:
-> https://post.naver.com/viewer/postView.nhn?volumeNo=28035064&memberNo=36733075
+<br> https://post.naver.com/viewer/postView.nhn?volumeNo=28035064&memberNo=36733075
