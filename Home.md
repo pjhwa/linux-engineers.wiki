@@ -1,1 +1,31 @@
-Welcome to the Linux-Inside-Out wiki!
+# 리눅스 엔지니어 기술 면접 질문지
+
+[구글 문서 버전](https://docs.google.com/document/d/1WE1V4uczxavqLY-nyr3qNqCxqzoOf8Vg6Z-Lf0c3DwU/edit?usp=sharing)이 손상됨에 따라 유용한 정보를 공유하자는 좋은 취지를 일부 몰상식한 사람들이 더이상 훼손하지 못하도록 GitHub Wiki로 내용을 옮겨 왔습니다.
+
+본 문서는 리눅스 시스템 엔지니어라면 적어도 이 정도의 내용은 알고 있어야 하지 않을까 하는 생각에 시작된 프로젝트의 일환입니다.
+리눅스 시스템 엔지니어를 채용할 때 기술 면접 단계에서 경력 사원의 실력을 파악하기 위해 던질 수 있는 난이도별 질문 형식으로 구성되어 있습니다. 난이도가 높아질수록 답변이 어려운 질문이 많습니다. 모르면 공부해서 알아가는거죠. 그래서 이 내용을 접하는 우리는 모두가 훌륭한 리눅스 시스템 엔지니어로 거듭나길 바랍니다.
+
+많은 분들이 질문과 답을 작성해주셨습니다. 문서 손상으로 인해 작성자들의 명단이 사라졌습니다만, 다시 한번 감사의 말씀을 전합니다.
+
+***
+
+* 질문은 Closed question 보다는 Open question의 형태가 더 좋습니다. 답변자가 문제에 대해서 어떤 식으로 답에 접근하는 지를 볼 수 있습니다. (단답형으로 네/아니오, 또는 ext3와 같이 답을 할 수 있는 질문은 답변자의 단편적인 지식만 알 수 있습니다.)
+
+### 난이도 
+하 - 경력 3년 차 미만
+중 - 경력 10년 차 미만
+상 - 경력 10년 차 이상
+
+***
+
+## 목차
+1. System Administration
+2. Kernel Internals
+3. Network
+4. Troubleshooting
+5. Performance & Tuning
+6. Experiences
+7. Embedded Linux Development
+8. Virtualization
+9. Cloud Computing
+10. Security
