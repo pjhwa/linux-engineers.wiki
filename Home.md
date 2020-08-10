@@ -20,9 +20,9 @@
 
 ## 목차
 1. [System Administration](https://github.com/pjhwa/linux-engineers/wiki/System-Administration)
-1. Kernel Internals
-1. Network
-1. Troubleshooting
+1. [Kernel Internals](https://github.com/pjhwa/linux-engineers/wiki/Kernel-Internals)
+1. [Network](https://github.com/pjhwa/linux-engineers/wiki/Network)
+1. [Troubleshooting](https://github.com/pjhwa/linux-engineers/wiki/Troubleshooting)
 1. Performance & Tuning
 1. Experiences
 1. Embedded Linux Development
