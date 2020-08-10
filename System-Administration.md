@@ -37,10 +37,12 @@ FUSE는 Filesystem in Userspace이며, 파일시스템 위에 가상의 사용�
 인터렉티브 응용프로그램 로더
 
 ### 8. 리눅스 서버에 원격으로 접근할 수 있는 방법과 장단점을 나열하시오.
+
 telnet, ssh, rsh, scp …
 
 ### 9. load average (/proc/loadavg) 값은 각각 어떤 의미고 어떻게 해석해야 하는가?
-* Load Average는 실행 중인 프로세스, I/O(b) 작업때문에 대기 중인 프로세스(r)의 개수를 더한 값이다.
+
+* Load Average는 실행 중인 프로세스의 I/O(b) 작업때문에 대기 중인 프로세스(r)의 개수를 더한 값이다.
 * uptime으로 현재 Load Average 수치(1분, 5분, 15분)를 확인하고, vmstat 로프로세스의 종류(r열, b열)와 개수를 확인한다.
 * cat /proc/sched_debug를 통해 더 자세한 정보를 확인할 수 있다.(특히, nr_running, runnable tasks 항목이 중요하다.)
 
