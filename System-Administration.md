@@ -57,7 +57,7 @@ telnet, ssh, rsh, scp …
 * VG :  물리적인 디바이스를 하나의 가상 디바이스 블록으로 그룹핑한 것
 * LV : VG로 그룹핑된 볼륨을 논리적인 블록디바이스(파티션)으로 만드는 것
 
-### 12. 리눅스 배포본을 비교해보시오. (Red Hat, CentOS, SUSE, Ubuntu)
+### 12. 리눅스 배포본을 비교해보시오. (Red Hat, CentOS, Oracle Linux, SUSE, Ubuntu)
 
 * 참고 자료
 https://post.naver.com/viewer/postView.nhn?volumeNo=28035064&memberNo=36733075
