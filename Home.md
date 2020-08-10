@@ -19,13 +19,13 @@
 ***
 
 ## 목차
-1. [System Administration](https://github.com/pjhwa/linux-engineers/wiki/1.-System-Administration)
-1. 2. Kernel Internals
-1. 3. Network
-1. 4. Troubleshooting
-1. 5. Performance & Tuning
-1. 6. Experiences
-1. 7. Embedded Linux Development
-1. 8. Virtualization
-1. 9. Cloud Computing
-1. 10. Security
+1. [System Administration](https://github.com/pjhwa/linux-engineers/wiki/System-Administration)
+1. Kernel Internals
+1. Network
+1. Troubleshooting
+1. Performance & Tuning
+1. Experiences
+1. Embedded Linux Development
+1. Virtualization
+1. Cloud Computing
+1. Security
