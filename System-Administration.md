@@ -47,16 +47,16 @@ telnet, ssh, rsh, scp …
 ### 10. load average (/proc/loadavg) 값은 각각 어떤 의미고 어떻게 해석해야 하는가?
 
 * Load Average는 실행 중인 프로세스의 I/O(b) 작업때문에 대기 중인 프로세스(r)의 개수를 더한 값이다.
-* uptime으로 현재 Load Average 수치(1분, 5분, 15분)를 확인하고, vmstat 로프로세스의 종류(r열, b열)와 개수를 확인한다.
-* cat /proc/sched_debug를 통해 더 자세한 정보를 확인할 수 있다.(특히, nr_running, runnable tasks 항목이 중요하다.)
+* uptime으로 현재 Load Average 수치(1분, 5분, 15분)를 확인하고, vmstat으로 프로세스의 종류(r열, b열)와 개수를 확인한다.
+* `cat /proc/sched_debug`를 통해 더 자세한 정보를 확인할 수 있다.(특히, nr_running, runnable tasks 항목이 중요하다.)
 
 ### 11. LVM structure에 대해서 설명해보시오.
 
 로지컬 볼륨 관리자
 
-* PV : 물리적인 디바이스 블록
-* VG :  물리적인 디바이스를 하나의 가상 디바이스 블록으로 그룹핑한 것
-* LV : VG로 그룹핑된 볼륨을 논리적인 블록디바이스(파티션)으로 만드는 것
+* PV(Physical Volume): 물리적인 디바이스 블록
+* VG(Volume Group):  물리적인 디바이스를 하나의 가상 디바이스 블록으로 그룹핑한 것
+* LV(Logical Volume): VG로 그룹핑된 볼륨을 논리적인 블록디바이스(파티션)으로 만드는 것
 
 ### 12. 리눅스 배포본을 비교해보시오. (Red Hat, CentOS, Oracle Linux, SUSE, Ubuntu)
 
