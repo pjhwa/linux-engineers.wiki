@@ -19,7 +19,7 @@
 ***
 
 ## 목차
-1. System Administration
+[1. System Administration](https://github.com/pjhwa/linux-engineers/wiki/1.-System-Administration)
 2. Kernel Internals
 3. Network
 4. Troubleshooting
