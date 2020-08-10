@@ -1,11 +1,11 @@
 ### 1. SAN, NAS, DAS의 차이점은 무엇인지 설명하시오.
 
-* DAS : 호스트에서 스토리지 또는 디스크로 1:1 직접연결
-* NAS : 네트워크에 연결된 스토리지 (여러대의 호스트가 network interface를 통해 NAS 스토리지로 N:1 연결가능)
-* SAN : 스토리지를 위한 네트워크(여러대의 호스트가 host bus adapter를 통해 스토리지로 N:1 연결가능)
+* DAS(Direct Attached Storage): 호스트에서 스토리지 또는 디스크로 1:1 직접 연결
+* NAS(Network Attached Storage): 네트워크에 연결된 스토리지 (여러 대의 호스트가 network interface를 통해 NAS 스토리지로 N:1 연결 가능)
+* SAN(Storage Area Network) : 스토리지를 위한 네트워크 (여러 대의 호스트가 host bus adapter를 통해 스토리지로 N:1 연결 가능)
 
-* 참고 자료
-http://daddycat.blogspot.kr/2011/05/das-nas-san.html
+> 참고 자료:
+> http://daddycat.blogspot.kr/2011/05/das-nas-san.html
 
 ### 2. chroot에 대해서 설명하시오.
 
@@ -21,8 +21,8 @@ http://daddycat.blogspot.kr/2011/05/das-nas-san.html
 * 파일시스템의 종류(ext, XFS, GFS, FAT16/32, NTFS, UFS, tmpFS…)
 
 ![](https://user-images.githubusercontent.com/2810001/89788092-8f3e0480-db59-11ea-8342-8e590bd3f0b0.png)
-* 참고 자료
-https://access.redhat.com/solutions/1532
+> 참고 자료:
+> https://access.redhat.com/solutions/1532
 
 ### 5. FUSE와 파일시스템의 차이는? 성능 차이를 무시하고라도 FUSE는 쓸만한가?
 
@@ -33,6 +33,7 @@ FUSE는 Filesystem in Userspace이며, 파일시스템 위에 가상의 사용�
 하드웨어를 서술하는 하나의 데이터 구조
 
 ### 7. 좀비(zombie) 프로세스에 대해서 설명하시오.
+
 부모 프로세스보다 먼저 자식 프로세스가 비정상적으로 종료되면서 메모리에 남아 있는 자식 프로세스
 
 ### 8. Shell이란 무엇인가?
@@ -59,5 +60,5 @@ telnet, ssh, rsh, scp …
 
 ### 12. 리눅스 배포본을 비교해보시오. (Red Hat, CentOS, Oracle Linux, SUSE, Ubuntu)
 
-* 참고 자료
-https://post.naver.com/viewer/postView.nhn?volumeNo=28035064&memberNo=36733075
+> 참고 자료:
+> https://post.naver.com/viewer/postView.nhn?volumeNo=28035064&memberNo=36733075
