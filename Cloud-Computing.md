@@ -171,6 +171,9 @@ HPC(High Performance Computing)나 클라우드 환경에서는 대량의 서버
 * 왜 쓰는가? 
 * 어떤 장점 및 단점이 있는가?
 
+> 참고 자료:
+<br>https://nch1234.tistory.com/741
+
 ### 44. 스태틱 컴파일된 바이너리가 왜 컨테이너 환경과 연관이 되는지 이야기해보시오.
 * immutable infrastructure가 무엇인가? 예를 들어 보라.
 
